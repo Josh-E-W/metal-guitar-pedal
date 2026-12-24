@@ -2,7 +2,7 @@
 
 A guitar pedal that combines an analog overdrive with a Teensy 4.1 for digital effects. It is designed to sit between a guitar and an amp that has no effects loop.
 
-**Status: in progress.** The power supply, input buffer, overdrive and first bypass relay were built and tested on a breadboard. The rev B circuit board is designed and passes KiCad's ERC and DRC with no violations. The digital effects are planned; there is no firmware in this repo yet.
+**Status: in progress.** On the breadboard, the power supply, input buffer and overdrive work, all three relays (K1, K2 and K3) switch, and clean audio passes through the Teensy and audio shield. The rev B circuit board is designed and passes KiCad's ERC and DRC with no violations. The digital effects are still to be written; there is no firmware in this repo yet.
 
 ![Render of the rev B board](docs/pcb-render.png)
 
